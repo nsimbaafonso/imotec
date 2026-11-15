@@ -30,6 +30,14 @@ export default function Equipa() {
       role: "Director de Projectos",
       redes: [{ name: "Facebook", icon: "fab fa-facebook-f", href: "#" }],
     },
+    {
+      id: 4,
+      image: "/img/equipa/diretor-de-obras.jpeg",
+      name: "Inoque Epalanga",
+      role: "Director de Obras",
+      ordemEngenheiros: "N.º 6605",
+      redes: [{ name: "Facebook", icon: "fab fa-facebook-f", href: "#" }],
+    },
   ];
 
   return (
@@ -66,6 +74,12 @@ export default function Equipa() {
                 <p className="mt-2 text-base leading-relaxed text-green-700">
                   {membro.role}
                 </p>
+
+                {membro.ordemEngenheiros && (
+                  <p className="mt-2 text-sm text-gray-500">
+                    Ordem dos Engenheiros de Angola: {membro.ordemEngenheiros}
+                  </p>
+                )}
 
                 {/* Redes sociais individuais */}
                 {membro.redes.length > 0 && (
