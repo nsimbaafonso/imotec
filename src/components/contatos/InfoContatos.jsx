@@ -16,7 +16,7 @@ const contactos = [
   {
     icon: "fa-location-dot",
     titulo: "Localização",
-    valor: "Município de Belas, Distrito Urbano do Kilamba, Angola",
+    valor: "Município do Kilamba, Distrito Urbano da Vila Flor, Luanda, Angola",
     href: null,
   },
 ];

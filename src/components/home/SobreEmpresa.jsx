@@ -29,8 +29,7 @@ export default function SobreEmpresa() {
           </h2>
 
           <p className="mt-6 text-base leading-relaxed text-gray-600 sm:text-lg">
-            A Imotec Engenharia &amp; Negócios, Lda., sediada no Município de
-            Belas, Distrito Urbano do Kilamba, desenvolve a sua actividade no
+            A Imotec Engenharia &amp; Negócios, Lda., sediada no Município do Kilamba, Distrito Urbano da Vila Flor, Luanda, Angola, desenvolve a sua actividade no
             sector da construção e da habitação, em parceria com parceiros
             estratégicos.
           </p>

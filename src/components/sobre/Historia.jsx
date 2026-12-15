@@ -16,8 +16,7 @@ export default function Historia() {
           </h2>
 
           <p className="mt-6 text-base leading-relaxed text-gray-700 sm:text-lg">
-            A Imotec Engenharia &amp; Negócios, Lda. está sediada no Município
-            de Belas, Distrito Urbano do Kilamba, Angola, e apresenta projectos
+            A Imotec Engenharia &amp; Negócios, Lda. está sediada no Município do Kilamba, Distrito Urbano da Vila Flor, Luanda, Angola, e apresenta projectos
             ligados à construção, à arquitectura e à habitação, trabalhando em
             parceria com parceiros estratégicos.
           </p>
@@ -50,7 +49,7 @@ export default function Historia() {
             src="/img/sobre-imotec2.jpg"
             alt="Projecto de construção da Imotec"
             className="h-full w-full object-cover transition-transform duration-500 ease-in-out hover:scale-105"
-            loading="lazy"
+            loading="eager"
           />
         </div>
       </div>
