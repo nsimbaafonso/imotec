@@ -6,14 +6,10 @@ import { Autoplay, A11y } from "swiper/modules";
 import "swiper/css";
 
 const parceiros = [
-  { id: 1, image: "/img/bai.png", name: "BAI" },
-  { id: 2, image: "/img/bfa.png", name: "BFA" },
-  { id: 3, image: "/img/bai.png", name: "BAI" },
-  { id: 4, image: "/img/bfa.png", name: "BFA" },
-  { id: 5, image: "/img/bai.png", name: "BAI" },
-  { id: 6, image: "/img/bfa.png", name: "BFA" },
-  { id: 7, image: "/img/bai.png", name: "BAI" },
-  { id: 8, image: "/img/bfa.png", name: "BFA" },
+  { id: 1, image: "/img/bfa.png", name: "BFA" },
+  { id: 2, image: "/img/cehja.png", name: "CEHJA" },
+  { id: 3, image: "/img/malef.png", name: "MALEF FILM" },
+  { id: 4, image: "/img/plus.png", name: "PLUS" },
 ];
 
 export default function Parceiros() {
