@@ -11,12 +11,12 @@ const redesSociais = [
   {
     nome: "Instagram",
     icone: "fab fa-instagram",
-    url: "",
+    url: "https://www.instagram.com/imotec_engenharia_e_negocios",
   },
   {
     nome: "LinkedIn",
     icone: "fab fa-linkedin-in",
-    url: "",
+    url: "https://www.linkedin.com/in/alexandre-soares-906293453",
   },
 ];
 
