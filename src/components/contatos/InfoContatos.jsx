@@ -98,7 +98,7 @@ export default function InfoContatos() {
             <div>
               <p className="text-sm text-gray-500">Localização</p>
               <p className="mt-2 font-semibold leading-relaxed text-black">
-                Município de Belas, Distrito Urbano do Kilamba, Angola
+                Município do Kilamba, Distrito Urbano da Vila Flor, Luanda, Angola
               </p>
             </div>
           </div>
