@@ -11,7 +11,7 @@ const redesSociais = [
   {
     nome: "Instagram",
     icone: "fab fa-instagram",
-    url: "https://www.instagram.com/imotec_engenharia_e_negocios",
+    url: "https://www.instagram.com/imotec_eng",
   },
   {
     nome: "LinkedIn",

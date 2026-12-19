@@ -24,7 +24,7 @@ const socialLinks = [
   },
   {
     name: "Instagram",
-    href: "https://www.instagram.com/imotec_engenharia_e_negocios",
+    href: "https://www.instagram.com/imotec_eng",
     icon: "fab fa-instagram",
   },
   {
