@@ -29,7 +29,7 @@ const socialLinks = [
   },
   {
     name: "LinkedIn",
-    href: "https://www.linkedin.com/",
+    href: "https://www.linkedin.com/in/alexandre-soares-906293453",
     icon: "fab fa-linkedin-in",
   },
   {
