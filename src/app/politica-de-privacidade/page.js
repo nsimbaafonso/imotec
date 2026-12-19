@@ -63,8 +63,7 @@ export default function PoliticaDePrivacidade() {
             <p className="mt-3">
               <strong>NIF:</strong> 5002167042
               <br />
-              <strong>Localização:</strong> Município de Belas, Distrito Urbano
-              do Kilamba, Angola.
+              <strong>Localização:</strong> Município do Kilamba, Distrito Urbano da Vila Flor, Luanda, Angola.
               <br />
               <strong>E-mail:</strong> imoteceng@gmail.com
             </p>
